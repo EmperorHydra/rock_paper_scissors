@@ -1,7 +1,9 @@
 import random
-print("Rock, Paper, Scissors Game!")
+print("Let's play rock, paper or scissors")
 player_choice = input("Choose rock,paper, or scissors: ").lower()
-computer_choice = random.choice(["rock","paper", "scissors"])
+choices = ["rock", "paper", "scissors"]
+computer_choice = random.choice(choices)
+print("Computer chose: " + computer_choice)
 if (player_choice == "rock" and computer_choice == "scissors") or (player_choice == "paper" and computer_choice == "rock") or (player_choice == "scissors" and computer_choice == "paper"):
     winner = "Player"
 elif player_choice == computer_choice:
@@ -10,8 +12,8 @@ else:
     winner = "Computer"
 
 if winner == "Player":
-    print("You win!")
+    print("You won!")
 elif winner == "Computer":
-    print("Computer wins!")
+    print("Computer won!")
 else:
     print("It's a tie!")
